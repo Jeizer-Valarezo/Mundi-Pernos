@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>POS Local MVP</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+  </head>
+  <body>
+    <main class="layout">
+      <section>
+        <h1>Productos</h1>
+        <div id="productos" class="grid"></div>
+      </section>
+
+      <aside class="panel">
+        <h2>Carrito</h2>
+        <ul id="carrito" class="carrito-lista"></ul>
+        <div class="resumen">
+          <span>Total</span>
+          <strong id="total">$0.00</strong>
+        </div>
+      </aside>
+    </main>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+  </body>
+</html>
